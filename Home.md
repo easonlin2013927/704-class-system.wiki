@@ -4,9 +4,9 @@
 
 | 身分 | 登入網址 |
 | --- | --- |
-| 學生 | [學生登入](https://easonlin2013927.github.io/704-announcement-system/?v=0.9.1#/student/login) |
-| 教師 | [教師登入](https://easonlin2013927.github.io/704-announcement-system/?v=0.9.1#/teacher/login) |
-| 維護人員（管理員） | [維護人員登入](https://easonlin2013927.github.io/704-announcement-system/?v=0.9.1#/admin/login) |
+| 學生 | [學生登入](https://easonlin2013927.github.io/704-announcement-system/?v=0.10.1#/student/login) |
+| 教師 | [教師登入](https://easonlin2013927.github.io/704-announcement-system/?v=0.10.1#/teacher/login) |
+| 維護人員（管理員） | [維護人員登入](https://easonlin2013927.github.io/704-announcement-system/?v=0.10.1#/admin/login) |
 
 請使用符合帳號角色的入口。更換網址不會取得其他角色的權限。
 
@@ -23,7 +23,7 @@
 
 API 與資料庫已完成連接，請使用管理員配發的帳號登入。
 
-## v0.9.1 頁面導覽
+## v0.10.1 頁面導覽
 
 首頁顯示公告搜尋、列表及活動倒數卡片；教師與管理員將滑鼠移入或點擊「新增」，即可選擇建立公告或活動。所有人直接在首頁查看活動倒數，「設定」進入個人或網站設定；屋子圖示隨時返回公告首頁。管理員在設定頁查看表格形式的服務、資料筆數及執行環境狀態；進入「帳號管理」先看人員清單，按「建立人員」才顯示表單。
 
@@ -36,3 +36,8 @@ API 與資料庫已完成連接，請使用管理員配發的帳號登入。
 ## 帳號編輯與登入控制
 
 建立或編輯人員時，可勾選「登入時要求更換密碼」與「停用帳戶」。名單提供「編輯」入口，教師可編輯學生，管理員可編輯所有角色。未勾選「重設密碼」時保留原密碼；停用或編輯後原有登入失效，要求換密碼的人員須先完成密碼變更才能使用系統。
+
+
+## 個人化與評論（v0.10.0）
+
+所有身分可由「設定 → 個人化」選擇 7 種顯示風格、設定暱稱與上傳頭像；公告作者可選擇開啟評論區。請參考[個人化設定說明](https://github.com/easonlin2013927/704-announcement-system/wiki/Personalization)。學生登入頁首顯示「班級公告」。
