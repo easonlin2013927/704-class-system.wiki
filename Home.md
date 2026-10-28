@@ -4,19 +4,21 @@
 
 | 身分 | 登入網址 |
 | --- | --- |
-| 學生 | [學生登入](https://easonlin2013927.github.io/704-announcement-system/?v=0.4.1#/student/login) |
-| 教師 | [教師登入](https://easonlin2013927.github.io/704-announcement-system/?v=0.4.1#/teacher/login) |
-| 維護人員（管理員） | [維護人員登入](https://easonlin2013927.github.io/704-announcement-system/?v=0.4.1#/admin/login) |
+| 學生 | [學生登入](https://easonlin2013927.github.io/704-announcement-system/?v=0.5.0#/student/login) |
+| 教師 | [教師登入](https://easonlin2013927.github.io/704-announcement-system/?v=0.5.0#/teacher/login) |
+| 維護人員（管理員） | [維護人員登入](https://easonlin2013927.github.io/704-announcement-system/?v=0.5.0#/admin/login) |
 
 請使用符合帳號角色的入口。更換網址不會取得其他角色的權限。
-
 
 請依照自己的身分選擇手冊：
 
 - [學生使用手冊](https://github.com/easonlin2013927/704-announcement-system/wiki/Student%E2%80%90Guide)：登入、尋找公告、閱讀重點與排除問題。
 - [教師使用手冊](https://github.com/easonlin2013927/704-announcement-system/wiki/Teacher%E2%80%90Guide)：撰寫、格式設定、發布、置頂、修改與刪除。
-- [管理員設定](https://github.com/easonlin2013927/704-announcement-system/wiki/Administrator%E2%80%90Setup)：資料庫、帳號權限、部署與維護。
+- [維護人員／管理員使用說明](https://github.com/easonlin2013927/704-announcement-system/wiki/Maintenance%E2%80%90Guide)：管理公告、建立帳號、設定全站跑馬公告及排除問題。
+- [管理員部署與設定](https://github.com/easonlin2013927/704-announcement-system/wiki/Administrator%E2%80%90Setup)：資料庫、部署與主機維護。
 
-公告由雲端資料庫集中儲存，不會因學生清除瀏覽器資料或更換手機而消失。沒有到期自動刪除功能；教師刪除或管理員維護資料庫才會移除。這是保留政策，不代表資料庫服務永不故障；管理員仍須備份。
+管理員擁有教師的全部公告權限，並可新增學生、教師、管理員帳號及調整角色。管理員也能編輯顯示在登入頁與登入後頁面頂端的全站跑馬公告。請閱讀管理員手冊了解詳細步驟。
+
+公告與帳號由雲端 PostgreSQL 集中管理，不會因清除瀏覽器資料或更換裝置而消失。公告不會自動到期；教師或管理員刪除後才會移除。管理員仍應定期備份資料庫。
 
 API 與資料庫已完成連接，請使用管理員配發的帳號登入。
