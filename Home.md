@@ -4,9 +4,9 @@
 
 | 身分 | 登入網址 |
 | --- | --- |
-| 學生 | [學生登入](https://easonlin2013927.github.io/704-announcement-system/?v=0.7.0#/student/login) |
-| 教師 | [教師登入](https://easonlin2013927.github.io/704-announcement-system/?v=0.7.0#/teacher/login) |
-| 維護人員（管理員） | [維護人員登入](https://easonlin2013927.github.io/704-announcement-system/?v=0.7.0#/admin/login) |
+| 學生 | [學生登入](https://easonlin2013927.github.io/704-announcement-system/?v=0.7.1#/student/login) |
+| 教師 | [教師登入](https://easonlin2013927.github.io/704-announcement-system/?v=0.7.1#/teacher/login) |
+| 維護人員（管理員） | [維護人員登入](https://easonlin2013927.github.io/704-announcement-system/?v=0.7.1#/admin/login) |
 
 請使用符合帳號角色的入口。更換網址不會取得其他角色的權限。
 
@@ -23,6 +23,6 @@
 
 API 與資料庫已完成連接，請使用管理員配發的帳號登入。
 
-## v0.7.0 頁面導覽
+## v0.7.1 頁面導覽
 
-首頁只顯示公告搜尋及列表；教師與管理員將滑鼠移入或點擊「新增」，即可選擇建立公告或活動。所有人由上方「活動」頁查看倒數，「設定」進入個人或網站設定；屋子圖示隨時返回公告首頁。管理員在設定頁查看表格形式的服務、資料筆數及執行環境狀態；進入「帳號管理」先看人員清單，按「建立人員」才顯示表單。
+首頁顯示公告搜尋、列表及活動倒數卡片；教師與管理員將滑鼠移入或點擊「新增」，即可選擇建立公告或活動。所有人直接在首頁查看活動倒數，「設定」進入個人或網站設定；屋子圖示隨時返回公告首頁。管理員在設定頁查看表格形式的服務、資料筆數及執行環境狀態；進入「帳號管理」先看人員清單，按「建立人員」才顯示表單。
