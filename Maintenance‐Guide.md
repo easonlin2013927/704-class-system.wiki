@@ -1,6 +1,6 @@
 # 維護人員／管理員使用說明
 
-[前往管理員登入](https://easonlin2013927.github.io/704-announcement-system/?v=0.5.0#/admin/login)
+[前往管理員登入](https://easonlin2013927.github.io/704-announcement-system/?v=0.5.1#/admin/login)
 
 教師或學生帳號不能登入管理員入口。管理員擁有教師的全部公告權限，並可管理全站帳號與跑馬公告。
 
