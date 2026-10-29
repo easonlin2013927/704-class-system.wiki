@@ -4,9 +4,9 @@
 
 | 身分 | 登入網址 |
 | --- | --- |
-| 學生 | [學生登入](https://easonlin2013927.github.io/704-announcement-system/?v=0.13.0#/student/login) |
-| 教師 | [教師登入](https://easonlin2013927.github.io/704-announcement-system/?v=0.13.0#/teacher/login) |
-| 維護人員（管理員） | [維護人員登入](https://easonlin2013927.github.io/704-announcement-system/?v=0.13.0#/admin/login) |
+| 學生 | [學生登入](https://easonlin2013927.github.io/704-announcement-system/?v=0.14.0#/student/login) |
+| 教師 | [教師登入](https://easonlin2013927.github.io/704-announcement-system/?v=0.14.0#/teacher/login) |
+| 維護人員（管理員） | [維護人員登入](https://easonlin2013927.github.io/704-announcement-system/?v=0.14.0#/admin/login) |
 
 請使用符合帳號角色的入口。更換網址不會取得其他角色的權限。
 
@@ -45,4 +45,12 @@ API 與資料庫已完成連接，請使用管理員配發的帳號登入。
 
 ## 小老師（v0.13.0）
 
-[小老師使用手冊](https://github.com/easonlin2013927/704-announcement-system/wiki/Assistant)。小老師與教師共用[教師／小老師登入入口](https://easonlin2013927.github.io/704-announcement-system/?v=0.13.0#/teacher/login)，可發布及管理公告與活動，無人員帳號管理及網站管理權限。管理員可在建立或編輯人員時指派小老師角色。
+[小老師使用手冊](https://github.com/easonlin2013927/704-announcement-system/wiki/Assistant)。小老師與教師共用[教師／小老師登入入口](https://easonlin2013927.github.io/704-announcement-system/?v=0.14.0#/teacher/login)，可發布及管理公告與活動，無人員帳號管理及網站管理權限。管理員可在建立或編輯人員時指派小老師角色。
+
+
+## 班級生活（v0.14.0）
+
+- [學生作業、提醒、聊天與行事曆手冊](https://github.com/easonlin2013927/704-announcement-system/wiki/StudentLife)：只包含學生入口及學生操作。
+- [教師與管理員班級管理手冊](https://github.com/easonlin2013927/704-announcement-system/wiki/Classroom)：科目、作業、缺交、個別評語、聊天管理及校內 iPad 連線排解。
+
+作業預設全班，可指定學生；完成勾選依帳號分別保存。缺交及評語只對當事學生顯示。行事曆整合作業截止、活動起訖與個人事項。學生可互相私訊及建立群組，管理員可處理檢舉或停用聊天。
