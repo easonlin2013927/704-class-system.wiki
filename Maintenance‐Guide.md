@@ -1,6 +1,6 @@
 # 維護人員／管理員使用說明
 
-[前往管理員登入](https://easonlin2013927.github.io/704-announcement-system/?v=0.10.1#/admin/login)
+[前往管理員登入](https://easonlin2013927.github.io/704-class-system/?v=0.14.1#/admin/login)
 
 教師或學生帳號不能登入管理員入口。管理員擁有教師的全部公告權限，並可管理全站帳號與跑馬公告。
 
@@ -24,7 +24,7 @@
 
 ## 管理公告
 
-操作方式與[教師使用手冊](https://github.com/easonlin2013927/704-announcement-system/wiki/Teacher%E2%80%90Guide)相同。管理員發布的公告作者會記錄為管理員顯示名稱，公告保存在 PostgreSQL，直到教師或管理員刪除。
+操作方式與[教師使用手冊](https://github.com/easonlin2013927/704-class-system/wiki/Teacher%E2%80%90Guide)相同。管理員發布的公告作者會記錄為管理員顯示名稱，公告保存在 PostgreSQL，直到教師或管理員刪除。
 
 ## 設定全站跑馬公告
 
@@ -47,7 +47,7 @@
 
 若無法登入，確認登入入口和帳號角色相符、帳號沒有被刪除，並檢查 API 與資料庫服務。若建立帳號或跑馬公告設定失敗，請先檢查 API 容器日誌、PostgreSQL 狀態與 Cloudflare Tunnel。
 
-資料庫備份、API 部署與主機端帳號復原步驟，請參閱[部署與主機維護手冊](https://github.com/easonlin2013927/704-announcement-system/blob/main/deploy/README.md)。
+資料庫備份、API 部署與主機端帳號復原步驟，請參閱[部署與主機維護手冊](https://github.com/easonlin2013927/704-class-system/blob/main/deploy/README.md)。
 
 ## v0.9.1 導覽
 
@@ -66,7 +66,7 @@
 
 ## 個人化、頭像與公告評論（v0.10.0）
 
-所有使用者可由「設定 → 個人化」自選七種風格、暱稱及頭像；這些是個人帳號設定，不影響其他使用者。頭像只接受 PNG/JPEG/WebP，最多 5 MB，伺服器會驗證格式及容量。完整步驟見[個人化設定 Wiki](https://github.com/easonlin2013927/704-announcement-system/wiki/Personalization)。
+所有使用者可由「設定 → 個人化」自選七種風格、暱稱及頭像；這些是個人帳號設定，不影響其他使用者。頭像只接受 PNG/JPEG/WebP，最多 5 MB，伺服器會驗證格式及容量。完整步驟見[個人化設定 Wiki](https://github.com/easonlin2013927/704-class-system/wiki/Personalization)。
 
 公告建立或編輯可啟用評論區；只有公告作者或管理員能切換開關，管理員亦可管理其他公告的評論。關閉評論不刪除舊評論。學生端只顯示「學生」及「全部人員」公告；教師公告不會洩漏到學生端。評論純文字最多 2,000 字，作者、評論者本人及管理員可依權限刪除。
 
