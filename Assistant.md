@@ -1,6 +1,6 @@
 # 小老師使用手冊
 
-[教師／小老師共用登入入口](https://easonlin2013927.github.io/704-announcement-system/?v=0.13.0#/teacher/login)
+[教師／小老師共用登入入口](https://easonlin2013927.github.io/704-class-system/?v=0.14.1#/teacher/login)
 
 小老師是獨立的帳號身分，由管理員在「帳號管理 → 建立人員」選擇「小老師」建立；既有帳號也可由管理員編輯角色。小老師使用教師入口登入，頁首顯示「小老師端」，不會被改成教師身分。
 
