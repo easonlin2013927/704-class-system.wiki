@@ -2,7 +2,7 @@
 
 學生登入頁面上方顯示「班級公告」。
 
-[前往學生登入](https://easonlin2013927.github.io/704-announcement-system/?v=0.14.0#/student/login)
+[前往學生登入](https://easonlin2013927.github.io/704-class-system/?v=0.14.1#/student/login)
 
 這份手冊只說明學生閱讀公告的操作。請向班級管理員取得正式網站網址及個人帳號。
 
@@ -85,4 +85,4 @@
 
 ## 作業、提醒、聊天與行事曆（v0.14.0）
 
-請閱讀[學生班級生活手冊](https://github.com/easonlin2013927/704-announcement-system/wiki/StudentLife)，了解作業完成勾選、私人缺交與評語、私訊及群組聊天、個人行事曆的操作。作業勾選只保存自己的檢查紀錄，不代表老師已確認繳交。
+請閱讀[學生班級生活手冊](https://github.com/easonlin2013927/704-class-system/wiki/StudentLife)，了解作業完成勾選、私人缺交與評語、私訊及群組聊天、個人行事曆的操作。作業勾選只保存自己的檢查紀錄，不代表老師已確認繳交。
