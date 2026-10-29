@@ -4,9 +4,9 @@
 
 | 身分 | 登入網址 |
 | --- | --- |
-| 學生 | [學生登入](https://easonlin2013927.github.io/704-announcement-system/?v=0.10.1#/student/login) |
-| 教師 | [教師登入](https://easonlin2013927.github.io/704-announcement-system/?v=0.10.1#/teacher/login) |
-| 維護人員（管理員） | [維護人員登入](https://easonlin2013927.github.io/704-announcement-system/?v=0.10.1#/admin/login) |
+| 學生 | [學生登入](https://easonlin2013927.github.io/704-announcement-system/?v=0.13.0#/student/login) |
+| 教師 | [教師登入](https://easonlin2013927.github.io/704-announcement-system/?v=0.13.0#/teacher/login) |
+| 維護人員（管理員） | [維護人員登入](https://easonlin2013927.github.io/704-announcement-system/?v=0.13.0#/admin/login) |
 
 請使用符合帳號角色的入口。更換網址不會取得其他角色的權限。
 
@@ -41,3 +41,8 @@ API 與資料庫已完成連接，請使用管理員配發的帳號登入。
 ## 個人化與評論（v0.10.0）
 
 所有身分可由「設定 → 個人化」選擇 7 種顯示風格、設定暱稱與上傳頭像；公告作者可選擇開啟評論區。請參考[個人化設定說明](https://github.com/easonlin2013927/704-announcement-system/wiki/Personalization)。學生登入頁首顯示「班級公告」。
+
+
+## 小老師（v0.13.0）
+
+[小老師使用手冊](https://github.com/easonlin2013927/704-announcement-system/wiki/Assistant)。小老師與教師共用[教師／小老師登入入口](https://easonlin2013927.github.io/704-announcement-system/?v=0.13.0#/teacher/login)，可發布及管理公告與活動，無人員帳號管理及網站管理權限。管理員可在建立或編輯人員時指派小老師角色。
