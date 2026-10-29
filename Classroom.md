@@ -1,6 +1,6 @@
 # 作業與個別學生紀錄（教師／管理員）
 
-[教師／小老師入口](https://easonlin2013927.github.io/704-class-system/?v=0.14.1#/teacher/login) · [管理員入口](https://easonlin2013927.github.io/704-class-system/?v=0.14.1#/admin/login)
+[教師／小老師入口](https://easonlin2013927.github.io/704-class-system/#/teacher/login) · [管理員入口](https://easonlin2013927.github.io/704-class-system/#/admin/login)
 
 ## 科目管理
 
@@ -58,3 +58,7 @@
 v0.14.1 已提供 Workers 替代網址，以測試原 `dpdns.org` 網域的信譽分類問題；它不保證一定能通過學校過濾。管理員可閱讀 [Worker 部署及配額說明](https://github.com/easonlin2013927/704-class-system/blob/main/deploy/worker/README.md)。
 
 新資料存放於 PostgreSQL 的 school_* 資料表，既有帳號與公告不會重建。請將這些表及原有表一起備份。系統不會自動清空作業、評語、聊天或事項；只有授權人員刪除、收回或刪除帳號時，相關紀錄才會依資料關聯移除。
+
+
+## 檢舉處理、聊天管理與班級積分
+教師及管理員從「檢舉處理」查看訊息、頭像與暱稱檢舉，可保留內容結案或移除該內容結案。管理員從「聊天管理」查看台灣時間當月的訊息數並禁止或恢復個別學生發言。教師及管理員可從班級排行榜選擇學生，輸入正數加分、負數扣分並填寫原因；所有角色可查看總分排行，小老師不能調整積分或處理檢舉。
