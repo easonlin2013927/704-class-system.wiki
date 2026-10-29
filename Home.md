@@ -4,9 +4,9 @@
 
 | 身分 | 登入網址 |
 | --- | --- |
-| 學生 | [學生登入](https://easonlin2013927.github.io/704-class-system/?v=0.14.1#/student/login) |
-| 教師 | [教師登入](https://easonlin2013927.github.io/704-class-system/?v=0.14.1#/teacher/login) |
-| 維護人員（管理員） | [維護人員登入](https://easonlin2013927.github.io/704-class-system/?v=0.14.1#/admin/login) |
+| 學生 | [學生登入](https://easonlin2013927.github.io/704-class-system/#/student/login) |
+| 教師 | [教師登入](https://easonlin2013927.github.io/704-class-system/#/teacher/login) |
+| 維護人員（管理員） | [維護人員登入](https://easonlin2013927.github.io/704-class-system/#/admin/login) |
 
 請使用符合帳號角色的入口。更換網址不會取得其他角色的權限。
 
@@ -45,7 +45,7 @@ API 與資料庫已完成連接，請使用管理員配發的帳號登入。
 
 ## 小老師（v0.13.0）
 
-[小老師使用手冊](https://github.com/easonlin2013927/704-class-system/wiki/Assistant)。小老師與教師共用[教師／小老師登入入口](https://easonlin2013927.github.io/704-class-system/?v=0.14.1#/teacher/login)，可發布及管理公告與活動，無人員帳號管理及網站管理權限。管理員可在建立或編輯人員時指派小老師角色。
+[小老師使用手冊](https://github.com/easonlin2013927/704-class-system/wiki/Assistant)。小老師與教師共用[教師／小老師登入入口](https://easonlin2013927.github.io/704-class-system/#/teacher/login)，可發布及管理公告與活動，無人員帳號管理及網站管理權限。管理員可在建立或編輯人員時指派小老師角色。
 
 
 ## 班級生活（v0.14.0）
@@ -60,3 +60,7 @@ API 與資料庫已完成連接，請使用管理員配發的帳號登入。
 網站已改用 Workers API，原有帳號及資料保留。請使用上方新版登入入口。學校 Wi-Fi 的 iPad 已確認可開啟新健康檢查頁，實際登入仍需在裝置測試。
 
 [教師與管理員連線排解](Classroom) · [Worker 部署及配額說明](https://github.com/easonlin2013927/704-class-system/blob/main/deploy/worker/README.md)
+
+
+## v0.15.0 新功能
+登入後可使用儀表板查看時間與資訊總覽，個人化設定可上傳圖片或 GIF 桌布。學生成績簿可由學生、教師及管理員登錄；教師及管理員可查看所有學生的成績。管理員可在聊天紀錄查看群組與私訊。
