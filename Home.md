@@ -68,3 +68,5 @@ API 與資料庫已完成連接，請使用管理員配發的帳號登入。
 ## 系統故障與診斷
 
 自 v0.49.0 起，故障卡片提供診斷代碼與參考資訊。請見[系統錯誤代碼與故障排查](https://github.com/easonlin2013927/704-class-system/wiki/System-Error-Codes)。
+
+[一鍵問題回報（v0.50.0）](https://github.com/easonlin2013927/704-class-system/wiki/One-Click-Reports)
