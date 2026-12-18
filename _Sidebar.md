@@ -13,3 +13,6 @@
 [SYS-WEB-006：測試郵件畫面錯誤](https://github.com/easonlin2013927/704-class-system/wiki/SYS-WEB-006)
 
 [系統郵件 HTML 與樣式](https://github.com/easonlin2013927/704-class-system/wiki/Email-Templates)
+
+[寄信拒絕原因與重試規則](https://github.com/easonlin2013927/704-class-system/wiki/Mail-Delivery-Diagnostics)
+
