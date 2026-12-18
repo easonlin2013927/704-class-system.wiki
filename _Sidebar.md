@@ -16,3 +16,6 @@
 
 [寄信拒絕原因與重試規則](https://github.com/easonlin2013927/704-class-system/wiki/Mail-Delivery-Diagnostics)
 
+
+[Brevo 寄件設定與 SMTP 金鑰](https://github.com/easonlin2013927/704-class-system/wiki/Brevo-Setup)
+
