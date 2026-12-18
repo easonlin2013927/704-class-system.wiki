@@ -9,3 +9,7 @@
 [完整備份下載與上傳還原](https://github.com/easonlin2013927/704-class-system/wiki/Local-Backup-and-Restore)
 
 [AgentMail 寄件設定](https://github.com/easonlin2013927/704-class-system/wiki/AgentMail-Setup)
+
+[SYS-WEB-006：測試郵件畫面錯誤](https://github.com/easonlin2013927/704-class-system/wiki/SYS-WEB-006)
+
+[系統郵件 HTML 與樣式](https://github.com/easonlin2013927/704-class-system/wiki/Email-Templates)
