@@ -19,3 +19,6 @@
 
 [Brevo 寄件設定與 SMTP 金鑰](https://github.com/easonlin2013927/704-class-system/wiki/Brevo-Setup)
 
+
+[Gmail 系統寄件、顯示名稱與頭像](https://github.com/easonlin2013927/704-class-system/wiki/Gmail-System-Sender)
+

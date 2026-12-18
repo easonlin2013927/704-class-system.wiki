@@ -86,3 +86,6 @@ API 與資料庫已完成連接，請使用管理員配發的帳號登入。
 
 [Brevo 寄件設定與 SMTP 金鑰](https://github.com/easonlin2013927/704-class-system/wiki/Brevo-Setup)
 
+
+[Gmail 系統寄件、顯示名稱與頭像](https://github.com/easonlin2013927/704-class-system/wiki/Gmail-System-Sender)
+
