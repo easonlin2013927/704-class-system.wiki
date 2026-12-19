@@ -22,3 +22,5 @@
 
 [Gmail 系統寄件、顯示名稱與頭像](https://github.com/easonlin2013927/704-class-system/wiki/Gmail-System-Sender)
 
+
+[登入速度與集中登入保護](https://github.com/easonlin2013927/704-class-system/blob/main/docs/login-performance.md)
